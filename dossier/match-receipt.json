@@ -1,0 +1,1980 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2",
+  "handoff_bytes": 61413,
+  "handoff_sha256": "7b130ca66056a57a16fc9057d05c94975d9403da9e068e63fd4b995801796a46",
+  "checked_at": "2026-11-29T12:06:48.315551+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\author.py",
+      "bytes": 65769,
+      "sha256": "f7ef7ae9415e50f6a37c1a9231b9afa831d5be12bd1c389235455a1d3ff320d8",
+      "claimed": "f7ef7ae9415e50f6a37c1a9231b9afa831d5be12bd1c389235455a1d3ff320d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\stages.py",
+      "bytes": 6292,
+      "sha256": "5b7d2a29c37560147cad892bd36c4138e6baa567f78cf45554b50bc6e47f5d2c",
+      "claimed": "5b7d2a29c37560147cad892bd36c4138e6baa567f78cf45554b50bc6e47f5d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.10d",
+      "bytes": 444928,
+      "sha256": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643",
+      "claimed": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.sdfb",
+      "bytes": 303040,
+      "sha256": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7",
+      "claimed": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.hmc",
+      "bytes": 17712691,
+      "sha256": "32454a23688f098e90ee8e8d19a77c23f885d887807c717bc36de3df9a258a65",
+      "claimed": "32454a23688f098e90ee8e8d19a77c23f885d887807c717bc36de3df9a258a65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.hmc",
+      "bytes": 17712691,
+      "sha256": "32454a23688f098e90ee8e8d19a77c23f885d887807c717bc36de3df9a258a65",
+      "claimed": "32454a23688f098e90ee8e8d19a77c23f885d887807c717bc36de3df9a258a65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\verification.json",
+      "bytes": 36509,
+      "sha256": "d6ef376464658296ae84f7e5cc94f8903f8878d390a9fcaa841c9cbc5b440999",
+      "claimed": "d6ef376464658296ae84f7e5cc94f8903f8878d390a9fcaa841c9cbc5b440999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\canonical-verify.log",
+      "bytes": 10344,
+      "sha256": "01e624ac95aa7e61c9d87815e7666fd40f87ebaa7f26becb7d1b0649af0ec319",
+      "claimed": "01e624ac95aa7e61c9d87815e7666fd40f87ebaa7f26becb7d1b0649af0ec319"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\semantic-parity.json",
+      "bytes": 240529,
+      "sha256": "d7eee45cd059c2f0baad3242c4f7d30f958321e13c7e6e6e9155bf43a8fcc944",
+      "claimed": "d7eee45cd059c2f0baad3242c4f7d30f958321e13c7e6e6e9155bf43a8fcc944"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\source-register.json",
+      "bytes": 16227,
+      "sha256": "d275f25681191510e1d2bc86e26cb9805e7232fbbe8ba9557a71797dba013f0b",
+      "claimed": "d275f25681191510e1d2bc86e26cb9805e7232fbbe8ba9557a71797dba013f0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 4398,
+      "sha256": "c198991097923c4c14244b619be3e489863820a362692bbac94020403cd7982d",
+      "claimed": "c198991097923c4c14244b619be3e489863820a362692bbac94020403cd7982d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\native-model-validation.json",
+      "bytes": 4242,
+      "sha256": "0222d6db5f1f74169b062a2ac275e6486749f15e9f4913ab8b540d6277abbc96",
+      "claimed": "0222d6db5f1f74169b062a2ac275e6486749f15e9f4913ab8b540d6277abbc96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\hmc-member-sha256.json",
+      "bytes": 10849,
+      "sha256": "4f86721ffab209eca58b9b8fe224d903c0b1cf539327b7f5bc118f9bf3bb4dfb",
+      "claimed": "4f86721ffab209eca58b9b8fe224d903c0b1cf539327b7f5bc118f9bf3bb4dfb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\skl2-cavity-children.json",
+      "bytes": 4154,
+      "sha256": "74be4efb71e3f0f630513357de07fa237ed845513d5c395d158f7f9d716a9d8f",
+      "claimed": "74be4efb71e3f0f630513357de07fa237ed845513d5c395d158f7f9d716a9d8f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\repack.vibe",
+      "bytes": 5686,
+      "sha256": "4a96edd4429a299fd992b1f10444d6a5fd1d02df895bb7d342fa26a00a5c13d8",
+      "claimed": "4a96edd4429a299fd992b1f10444d6a5fd1d02df895bb7d342fa26a00a5c13d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\source.vibe",
+      "bytes": 749961,
+      "sha256": "b31f08fbc42ce96745c27d81dc5082137e2f280897aede7102c481bc575f71cf",
+      "claimed": "b31f08fbc42ce96745c27d81dc5082137e2f280897aede7102c481bc575f71cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\element.n3",
+      "bytes": 21648,
+      "sha256": "5463fca1bff75b458e9ea3a6e23321d4dcac0efb954cde7f6395b7708d6d5a2f",
+      "claimed": "5463fca1bff75b458e9ea3a6e23321d4dcac0efb954cde7f6395b7708d6d5a2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\element.q42",
+      "bytes": 12294,
+      "sha256": "db00e40a31ece869717f9a0759d64483640d2c86f64b9783fcea5746aa3aa45f",
+      "claimed": "db00e40a31ece869717f9a0759d64483640d2c86f64b9783fcea5746aa3aa45f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.q42",
+      "bytes": 12294,
+      "sha256": "54d5094f628e7811c464af60c040d474d7787767f582c7457bda535c000706fd",
+      "claimed": "54d5094f628e7811c464af60c040d474d7787767f582c7457bda535c000706fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1408,
+      "sha256": "8ff1afafdb03b116619b749f2d1ecbb9e33390f7985fcfe3f7f807dd4d5674af",
+      "claimed": "8ff1afafdb03b116619b749f2d1ecbb9e33390f7985fcfe3f7f807dd4d5674af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\element.shex",
+      "bytes": 491,
+      "sha256": "352946554b461a04108b62fff1eb6792edfda8e2bbc8a9e6dcde2442d67f13df",
+      "claimed": "352946554b461a04108b62fff1eb6792edfda8e2bbc8a9e6dcde2442d67f13df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 513,
+      "sha256": "415554ce93200b10df6e7da3b7a90260b5c880c1fc9096bd65775a232ceb67f8",
+      "claimed": "415554ce93200b10df6e7da3b7a90260b5c880c1fc9096bd65775a232ceb67f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 616,
+      "sha256": "2985d08a986a716c696ae0f1916e95454cb0fc6f8bdc133d3f25be091c2fd5ba",
+      "claimed": "2985d08a986a716c696ae0f1916e95454cb0fc6f8bdc133d3f25be091c2fd5ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 4865,
+      "sha256": "c02e08283691319e92ae663d0c9bb06d8364385dfe1d7d89b6d3e1bda89c25b7",
+      "claimed": "c02e08283691319e92ae663d0c9bb06d8364385dfe1d7d89b6d3e1bda89c25b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\species.md",
+      "bytes": 2563,
+      "sha256": "59a92b2376ea7c63552dca7a5155cf47539fb3b554e72068c1c5b341aae7a736",
+      "claimed": "59a92b2376ea7c63552dca7a5155cf47539fb3b554e72068c1c5b341aae7a736"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 455346,
+      "sha256": "42c9d1cd9a49cc0e42018fdb81838c7d5bf8ffbeaf03eb8771ac828bea508c62",
+      "claimed": "42c9d1cd9a49cc0e42018fdb81838c7d5bf8ffbeaf03eb8771ac828bea508c62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 399331,
+      "sha256": "125f90c64790b79a0f67ea6ee4b678685b000a3e3f05a08459b8adf2446f5c6c",
+      "claimed": "125f90c64790b79a0f67ea6ee4b678685b000a3e3f05a08459b8adf2446f5c6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 464168,
+      "sha256": "3abb73b281f0ba7698a6ee46bf4ea47423929600087a9b956e9d1130c6e032f6",
+      "claimed": "3abb73b281f0ba7698a6ee46bf4ea47423929600087a9b956e9d1130c6e032f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\produce.log",
+      "bytes": 337,
+      "sha256": "392f40b6b4aadcc4f7752dd6fdf5f361cce07eeaadbf069481c0fdff84223023",
+      "claimed": "392f40b6b4aadcc4f7752dd6fdf5f361cce07eeaadbf069481c0fdff84223023"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\source-leaf.hmc",
+      "bytes": 1674747,
+      "sha256": "77cb3408bc7794a3b3136c8ca50487bd8b9e2f9df8efb7279ab2ae1094b1a061",
+      "claimed": "77cb3408bc7794a3b3136c8ca50487bd8b9e2f9df8efb7279ab2ae1094b1a061"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\source.vibe",
+      "bytes": 153991,
+      "sha256": "25f008a9f21822e92bddbe002add9e456d9c4421fea0abdd017447c8bff827a8",
+      "claimed": "25f008a9f21822e92bddbe002add9e456d9c4421fea0abdd017447c8bff827a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\blastocoel-cavity\\produce.log",
+      "bytes": 337,
+      "sha256": "d78d5ede7a5b8865b49a2295ada35bc47ca4c5ef6a4266b83452dad622b4627a",
+      "claimed": "d78d5ede7a5b8865b49a2295ada35bc47ca4c5ef6a4266b83452dad622b4627a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\blastocoel-cavity\\source-leaf.hmc",
+      "bytes": 600041,
+      "sha256": "ab760db5ae54e711c309e4ae8e76111b16ce016b51f775b38020a96d09eb6cba",
+      "claimed": "ab760db5ae54e711c309e4ae8e76111b16ce016b51f775b38020a96d09eb6cba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\blastocoel-cavity\\source.vibe",
+      "bytes": 93904,
+      "sha256": "5cce2a369b88c770cc86f5d1252c9a1a3276fd292bd921e48846e1ac275450f4",
+      "claimed": "5cce2a369b88c770cc86f5d1252c9a1a3276fd292bd921e48846e1ac275450f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\chorionic-cavity\\produce.log",
+      "bytes": 337,
+      "sha256": "e987df14e1fe078155af7081f1a1a588645ed60ed876ec8f86d3e074613ef705",
+      "claimed": "e987df14e1fe078155af7081f1a1a588645ed60ed876ec8f86d3e074613ef705"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\chorionic-cavity\\source-leaf.hmc",
+      "bytes": 669652,
+      "sha256": "69b864e9881c6373cd7d2408b20218634258fa4280d884828b204374ad9d152d",
+      "claimed": "69b864e9881c6373cd7d2408b20218634258fa4280d884828b204374ad9d152d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\chorionic-cavity\\source.vibe",
+      "bytes": 125146,
+      "sha256": "567f9a9a8177bdff0c82cb17bf087c02219ccc3a26891216f4c805b6fd2640c0",
+      "claimed": "567f9a9a8177bdff0c82cb17bf087c02219ccc3a26891216f4c805b6fd2640c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\primary-yolk-sac-cavity\\produce.log",
+      "bytes": 337,
+      "sha256": "14454c62dcb78db6989639b60c11ca00d8bc399dd4a75cb50782ac69f84b1ef1",
+      "claimed": "14454c62dcb78db6989639b60c11ca00d8bc399dd4a75cb50782ac69f84b1ef1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\primary-yolk-sac-cavity\\source-leaf.hmc",
+      "bytes": 718837,
+      "sha256": "7467d96c004385bb3b77619ebc0e5a2786b373790cb0d9a35a76d292a38c6310",
+      "claimed": "7467d96c004385bb3b77619ebc0e5a2786b373790cb0d9a35a76d292a38c6310"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\primary-yolk-sac-cavity\\source.vibe",
+      "bytes": 148283,
+      "sha256": "19e900feb329510fa7338fe5131f411e408a640993f8f9dd25c200e2c8f121a9",
+      "claimed": "19e900feb329510fa7338fe5131f411e408a640993f8f9dd25c200e2c8f121a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\primary-yolk-sac-cavity\\export\\primary-yolk-sac-cavity.10d",
+      "bytes": 343232,
+      "sha256": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29",
+      "claimed": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\primary-yolk-sac-cavity\\export\\primary-yolk-sac-cavity.sdfb",
+      "bytes": 206272,
+      "sha256": "e373241b898cff75b85d87beda0ab9d20f005a2fa0b7592eb93134c03a01613f",
+      "claimed": "e373241b898cff75b85d87beda0ab9d20f005a2fa0b7592eb93134c03a01613f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\primary-yolk-sac-cavity\\export\\sections\\coronal-bilaminar-amniotic-yolk-yolk-oblique.json",
+      "bytes": 1207,
+      "sha256": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382",
+      "claimed": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\chorionic-cavity\\export\\chorionic-cavity.10d",
+      "bytes": 319680,
+      "sha256": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1",
+      "claimed": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\chorionic-cavity\\export\\chorionic-cavity.sdfb",
+      "bytes": 202816,
+      "sha256": "06de1540d609164e8547e2e4967a3c6dc6993035d1a682daab9510c4bf7935b3",
+      "claimed": "06de1540d609164e8547e2e4967a3c6dc6993035d1a682daab9510c4bf7935b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\chorionic-cavity\\export\\sections\\axial-chorionic-vesicle.json",
+      "bytes": 1209,
+      "sha256": "29524831ae352dca9cca6ec3e0be8d9daa2bebd9cb8f293325a3231ee2295c92",
+      "claimed": "29524831ae352dca9cca6ec3e0be8d9daa2bebd9cb8f293325a3231ee2295c92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\blastocoel-cavity\\export\\blastocoel-cavity.10d",
+      "bytes": 290304,
+      "sha256": "58d69d353b468b9f3fc7b8a1381b4421fa1406b3ec90d08fa12e3e3e625ffb4c",
+      "claimed": "58d69d353b468b9f3fc7b8a1381b4421fa1406b3ec90d08fa12e3e3e625ffb4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\blastocoel-cavity\\export\\blastocoel-cavity.sdfb",
+      "bytes": 193600,
+      "sha256": "c61647bcde30da6b467f7f3f52763fc978fd6e947881a7babb1e35c64694f16e",
+      "claimed": "c61647bcde30da6b467f7f3f52763fc978fd6e947881a7babb1e35c64694f16e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\blastocoel-cavity\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "a6ff26b28898351ae6502a0ae160509382de9f3ec7cb047c0af7c45d956d0af1",
+      "claimed": "a6ff26b28898351ae6502a0ae160509382de9f3ec7cb047c0af7c45d956d0af1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\export\\amniotic-cavity.10d",
+      "bytes": 440000,
+      "sha256": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9",
+      "claimed": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\export\\amniotic-cavity.sdfb",
+      "bytes": 303040,
+      "sha256": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7",
+      "claimed": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.10d",
+      "bytes": 444928,
+      "sha256": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643",
+      "claimed": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.sdfb",
+      "bytes": 303040,
+      "sha256": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7",
+      "claimed": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\export\\diagnostics\\coronal-bilaminar-amniotic-yolk.json",
+      "bytes": 1199,
+      "sha256": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45",
+      "claimed": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\section-sources\\amniotic-cavity\\export\\sections\\coronal-bilaminar-amniotic-yolk-amnion-oblique.json",
+      "bytes": 1204,
+      "sha256": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86",
+      "claimed": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\produce.log",
+      "bytes": 330,
+      "sha256": "14129ad781bb7b11c3da9ebf7fd33995abad6a4f8f7ace952a568aabe5fc8775",
+      "claimed": "14129ad781bb7b11c3da9ebf7fd33995abad6a4f8f7ace952a568aabe5fc8775"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\source-leaf.hmc",
+      "bytes": 2909561,
+      "sha256": "6d372854cad42d09b3486f7989941df7af7941d2e000f47ede66018baa5df334",
+      "claimed": "6d372854cad42d09b3486f7989941df7af7941d2e000f47ede66018baa5df334"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\source.vibe",
+      "bytes": 663449,
+      "sha256": "8f8c69405cdec5a0616d6a8a9dc3ab83bcbe2ce72df6eae9ea4f6fd58d7cb671",
+      "claimed": "8f8c69405cdec5a0616d6a8a9dc3ab83bcbe2ce72df6eae9ea4f6fd58d7cb671"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 382336,
+      "sha256": "3f9b3e081ccecab173d0cb9c56d2169af63fa57fcdec5b0198db30b0e5d28615",
+      "claimed": "3f9b3e081ccecab173d0cb9c56d2169af63fa57fcdec5b0198db30b0e5d28615"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\attachment-pole-and-blastocoel.png",
+      "bytes": 17629,
+      "sha256": "7a2fc54230073f270f53a60d9b7d90836a679912bade5e66205f375bee0bdf46",
+      "claimed": "7a2fc54230073f270f53a60d9b7d90836a679912bade5e66205f375bee0bdf46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5",
+      "claimed": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\bilaminar-amnion-primary-yolk.png",
+      "bytes": 25660,
+      "sha256": "58f1531b8b1fb43bf3a612abc784ded199bafaba07efdbde7bf60a0b82e3a516",
+      "claimed": "58f1531b8b1fb43bf3a612abc784ded199bafaba07efdbde7bf60a0b82e3a516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b",
+      "claimed": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\chorionic-cavity-and-stalk-relief.png",
+      "bytes": 27436,
+      "sha256": "e3d4f1ceabde999ef43b4e43ce3e30274bf94f35264a836f698d4b89f352259d",
+      "claimed": "e3d4f1ceabde999ef43b4e43ce3e30274bf94f35264a836f698d4b89f352259d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e",
+      "claimed": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\free-blastocyst-embryonic-pole.png",
+      "bytes": 15365,
+      "sha256": "d94efd84fc8a5ae35e74764f14b353bf687b19e207e9f4ed06389fa40b2b3f8c",
+      "claimed": "d94efd84fc8a5ae35e74764f14b353bf687b19e207e9f4ed06389fa40b2b3f8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01",
+      "claimed": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-source\\export\\dissection\\zygote-pronuclei.png",
+      "bytes": 12915,
+      "sha256": "4cd40a02b7f2e9e999af33e54c11ec97ae1de04eed52e323b5df0ff9aca633bf",
+      "claimed": "4cd40a02b7f2e9e999af33e54c11ec97ae1de04eed52e323b5df0ff9aca633bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\attachment-pole-and-blastocoel\\front-view-assumed.png",
+      "bytes": 160116,
+      "sha256": "73d75384eaa13efc48192b809368200543554c15c0a49e19fc52280c2661036a",
+      "claimed": "73d75384eaa13efc48192b809368200543554c15c0a49e19fc52280c2661036a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\attachment-pole-and-blastocoel\\index.html",
+      "bytes": 622890,
+      "sha256": "b8414e86cef2b869c60a44b93760475885cb5f00da537edc3472a29a99ee81d3",
+      "claimed": "b8414e86cef2b869c60a44b93760475885cb5f00da537edc3472a29a99ee81d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\attachment-pole-and-blastocoel\\review-receipt.json",
+      "bytes": 3696,
+      "sha256": "ae63d1409ffb975f7c4a4acd6eb5f25eb40a2dc606e784513f05523e688233b4",
+      "claimed": "ae63d1409ffb975f7c4a4acd6eb5f25eb40a2dc606e784513f05523e688233b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\attachment-pole-and-blastocoel\\side-view-assumed.png",
+      "bytes": 127646,
+      "sha256": "1494a0f5848967d6bdad88fba36ec6f384e5fd20323075d5ef7b59a2ddc5e869",
+      "claimed": "1494a0f5848967d6bdad88fba36ec6f384e5fd20323075d5ef7b59a2ddc5e869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\attachment-pole-and-blastocoel\\three-quarter-view-assumed.png",
+      "bytes": 162494,
+      "sha256": "8e55a532bcc2ccb7e9b4100793b5391a9ea07337c4d9df8953f1953e0059b90e",
+      "claimed": "8e55a532bcc2ccb7e9b4100793b5391a9ea07337c4d9df8953f1953e0059b90e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\bilaminar-amnion-primary-yolk\\front-view-assumed.png",
+      "bytes": 203116,
+      "sha256": "a274bd1de17f2c16bc7c56f84b15721c610f367b63884ddf4840534053493801",
+      "claimed": "a274bd1de17f2c16bc7c56f84b15721c610f367b63884ddf4840534053493801"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\bilaminar-amnion-primary-yolk\\index.html",
+      "bytes": 773130,
+      "sha256": "4932a43ad617f0f2b55df4dc6ebd6e00b4b78a8a22b031681f5b5de2f5f68018",
+      "claimed": "4932a43ad617f0f2b55df4dc6ebd6e00b4b78a8a22b031681f5b5de2f5f68018"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\bilaminar-amnion-primary-yolk\\review-receipt.json",
+      "bytes": 3767,
+      "sha256": "8a057241375e8de171fa6b1504acce06eca6b04d0162e2b3edc02eb6280955ed",
+      "claimed": "8a057241375e8de171fa6b1504acce06eca6b04d0162e2b3edc02eb6280955ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\bilaminar-amnion-primary-yolk\\side-view-assumed.png",
+      "bytes": 155697,
+      "sha256": "7c3fe1fc87272e4796b799fc0c180b8332410117f54d88981f117ace3a69d8fc",
+      "claimed": "7c3fe1fc87272e4796b799fc0c180b8332410117f54d88981f117ace3a69d8fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\bilaminar-amnion-primary-yolk\\three-quarter-view-assumed.png",
+      "bytes": 204071,
+      "sha256": "bd4b45f850e6bc80d93704028f3d6c12bd8910ed86f2eadad11a7d166083c036",
+      "claimed": "bd4b45f850e6bc80d93704028f3d6c12bd8910ed86f2eadad11a7d166083c036"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\chorionic-cavity-and-stalk-relief\\front-view-assumed.png",
+      "bytes": 185539,
+      "sha256": "2aca47d224e119c77881ef4ac30eca4aae544e28cb150e4c77cb015f026b0cb6",
+      "claimed": "2aca47d224e119c77881ef4ac30eca4aae544e28cb150e4c77cb015f026b0cb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\chorionic-cavity-and-stalk-relief\\index.html",
+      "bytes": 749061,
+      "sha256": "6960e12515d3a1e0e4f891586cd8371fcfc5e139763dec4086d71b0990de56bf",
+      "claimed": "6960e12515d3a1e0e4f891586cd8371fcfc5e139763dec4086d71b0990de56bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\chorionic-cavity-and-stalk-relief\\review-receipt.json",
+      "bytes": 3686,
+      "sha256": "119efb36c189ed7ce42ab9eefd172ff9c4c0329f97a5d6abca508d580fe0c82a",
+      "claimed": "119efb36c189ed7ce42ab9eefd172ff9c4c0329f97a5d6abca508d580fe0c82a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\chorionic-cavity-and-stalk-relief\\side-view-assumed.png",
+      "bytes": 167890,
+      "sha256": "c77ceefb7893fb4b66a20612270c8c0af8667691e3dd3f034a7dd61df21a52e6",
+      "claimed": "c77ceefb7893fb4b66a20612270c8c0af8667691e3dd3f034a7dd61df21a52e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\chorionic-cavity-and-stalk-relief\\three-quarter-view-assumed.png",
+      "bytes": 191454,
+      "sha256": "96666cdbaee01b15d97f4965e63135473e6140dc338262c2aefc0acb24325236",
+      "claimed": "96666cdbaee01b15d97f4965e63135473e6140dc338262c2aefc0acb24325236"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\free-blastocyst-embryonic-pole\\front-view-assumed.png",
+      "bytes": 164068,
+      "sha256": "4fa5358926e4bcec856a9c64604a97b1b4bbe44f321b26a9d04337fd83f95f59",
+      "claimed": "4fa5358926e4bcec856a9c64604a97b1b4bbe44f321b26a9d04337fd83f95f59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\free-blastocyst-embryonic-pole\\index.html",
+      "bytes": 617911,
+      "sha256": "ff4f24beaca951484e39167246c64280a34c6ebd4f8bdf12371312f41ef2a4a7",
+      "claimed": "ff4f24beaca951484e39167246c64280a34c6ebd4f8bdf12371312f41ef2a4a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\free-blastocyst-embryonic-pole\\review-receipt.json",
+      "bytes": 3769,
+      "sha256": "9d867efc04e3a3f2174196b033362b99bb84f352481f3848d857abac715df392",
+      "claimed": "9d867efc04e3a3f2174196b033362b99bb84f352481f3848d857abac715df392"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\free-blastocyst-embryonic-pole\\side-view-assumed.png",
+      "bytes": 127425,
+      "sha256": "d8b59a9cdc9e053e3f0dbe141c40784d48eec13280820ab6e703ce1d680eef08",
+      "claimed": "d8b59a9cdc9e053e3f0dbe141c40784d48eec13280820ab6e703ce1d680eef08"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\free-blastocyst-embryonic-pole\\three-quarter-view-assumed.png",
+      "bytes": 154974,
+      "sha256": "dcfb6f36e7abd958a50f3b713fab3c1711ffde98e500e8b4325d48133fc7eab4",
+      "claimed": "dcfb6f36e7abd958a50f3b713fab3c1711ffde98e500e8b4325d48133fc7eab4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\zygote-pronuclei\\front-view-assumed.png",
+      "bytes": 101711,
+      "sha256": "54fb1c3195a5a4bb5fda9f7651ddd6f9ff169977d91593f3a7c0911fc9e7292e",
+      "claimed": "54fb1c3195a5a4bb5fda9f7651ddd6f9ff169977d91593f3a7c0911fc9e7292e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\zygote-pronuclei\\index.html",
+      "bytes": 427838,
+      "sha256": "db0bce84fc4fe603e7ed58ccebb49ac7a44eca1d237525a9285cef42d361e6f9",
+      "claimed": "db0bce84fc4fe603e7ed58ccebb49ac7a44eca1d237525a9285cef42d361e6f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\zygote-pronuclei\\review-receipt.json",
+      "bytes": 3682,
+      "sha256": "de3795e84493afc9d553f99b17c6a39adcbbe65d57f039371979bdd3da02e2b3",
+      "claimed": "de3795e84493afc9d553f99b17c6a39adcbbe65d57f039371979bdd3da02e2b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\zygote-pronuclei\\side-view-assumed.png",
+      "bytes": 100452,
+      "sha256": "368a0ce6b76d65473003b9fdac111632fc2806742224ddd3052707c5296e1971",
+      "claimed": "368a0ce6b76d65473003b9fdac111632fc2806742224ddd3052707c5296e1971"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\dissection-preview\\zygote-pronuclei\\three-quarter-view-assumed.png",
+      "bytes": 101847,
+      "sha256": "e229c9f8c28a399d4fd669f4b0a77be1ca739b1cbdacd6c2a0ccf15d352b4aae",
+      "claimed": "e229c9f8c28a399d4fd669f4b0a77be1ca739b1cbdacd6c2a0ccf15d352b4aae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\produce.log",
+      "bytes": 338,
+      "sha256": "b955211e3b278daf3c7276e1d1e4a61ef3c442782770faacfc5c1a80e55116ca",
+      "claimed": "b955211e3b278daf3c7276e1d1e4a61ef3c442782770faacfc5c1a80e55116ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\source-leaf.hmc",
+      "bytes": 2237423,
+      "sha256": "96a322ca3ff7790b688348c3cf1edec5a9fd826111bd2fab51ff384683c8643b",
+      "claimed": "96a322ca3ff7790b688348c3cf1edec5a9fd826111bd2fab51ff384683c8643b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\source.vibe",
+      "bytes": 749961,
+      "sha256": "b31f08fbc42ce96745c27d81dc5082137e2f280897aede7102c481bc575f71cf",
+      "claimed": "b31f08fbc42ce96745c27d81dc5082137e2f280897aede7102c481bc575f71cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa",
+      "claimed": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8",
+      "claimed": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73",
+      "claimed": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df",
+      "claimed": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d",
+      "claimed": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0",
+      "claimed": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 82624,
+      "sha256": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57",
+      "claimed": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1",
+      "claimed": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709",
+      "claimed": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532",
+      "claimed": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09",
+      "claimed": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\geometry-probe\\export\\stages-evidence\\cs02-separate-blastomeres.10d",
+      "bytes": 678848,
+      "sha256": "76d19079bba6990629ef63e4af76edfd74a0e7eb314415ea4e3d78639650226d",
+      "claimed": "76d19079bba6990629ef63e4af76edfd74a0e7eb314415ea4e3d78639650226d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs01-zygote\\front-view-assumed.png",
+      "bytes": 210400,
+      "sha256": "0001bc50d47a7fa48127db06d45253b31650e5560732cc07b97c89017dff7dd3",
+      "claimed": "0001bc50d47a7fa48127db06d45253b31650e5560732cc07b97c89017dff7dd3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs01-zygote\\index.html",
+      "bytes": 764892,
+      "sha256": "823fb1628f08b1942a465fff2f5868da8248d83588b76c18fa8628ae24b3c5d7",
+      "claimed": "823fb1628f08b1942a465fff2f5868da8248d83588b76c18fa8628ae24b3c5d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs01-zygote\\review-receipt.json",
+      "bytes": 3700,
+      "sha256": "4640443485730344d2b4ac609cea36633cc24a192ea56a5a9694f29fbadc17d1",
+      "claimed": "4640443485730344d2b4ac609cea36633cc24a192ea56a5a9694f29fbadc17d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs01-zygote\\side-view-assumed.png",
+      "bytes": 187141,
+      "sha256": "ed3f3b044f14f9b0663ef8ef6e95d144ea05fb5aba2616be0aa8c5564c4daaa7",
+      "claimed": "ed3f3b044f14f9b0663ef8ef6e95d144ea05fb5aba2616be0aa8c5564c4daaa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs01-zygote\\three-quarter-view-assumed.png",
+      "bytes": 159262,
+      "sha256": "365fd59b9cd81439860d49268c50c63590bc0c316242e9f3cc38041fe5e5f751",
+      "claimed": "365fd59b9cd81439860d49268c50c63590bc0c316242e9f3cc38041fe5e5f751"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs02-compact-morula\\front-view-assumed.png",
+      "bytes": 212226,
+      "sha256": "efd8eea83dbfa382f5b7ae1ea600d336bc5dc8022b4de811d1c383acb507c69e",
+      "claimed": "efd8eea83dbfa382f5b7ae1ea600d336bc5dc8022b4de811d1c383acb507c69e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs02-compact-morula\\index.html",
+      "bytes": 801200,
+      "sha256": "f17bc924e959c8dd0453239999062e1b7ab3feab0d8d57a922fbeb55232f543f",
+      "claimed": "f17bc924e959c8dd0453239999062e1b7ab3feab0d8d57a922fbeb55232f543f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs02-compact-morula\\review-receipt.json",
+      "bytes": 3696,
+      "sha256": "c64342a436106fdf18b48fccf04241f2d9615d34d248aead90b773febdf8722b",
+      "claimed": "c64342a436106fdf18b48fccf04241f2d9615d34d248aead90b773febdf8722b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs02-compact-morula\\side-view-assumed.png",
+      "bytes": 204802,
+      "sha256": "acb4e61c694cd595267b95dd71dcfb6b1e7df0feb2c9ee9568621a14e788dd9a",
+      "claimed": "acb4e61c694cd595267b95dd71dcfb6b1e7df0feb2c9ee9568621a14e788dd9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs02-compact-morula\\three-quarter-view-assumed.png",
+      "bytes": 166994,
+      "sha256": "01d8895ac7c4f63b4fb6c59dd853e4846fc701e7cecf8aa6c26fcf20c1a41fdf",
+      "claimed": "01d8895ac7c4f63b4fb6c59dd853e4846fc701e7cecf8aa6c26fcf20c1a41fdf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs03-free-blastocyst\\front-view-assumed.png",
+      "bytes": 385135,
+      "sha256": "ab71efab85a81441d5f99c64ce4ab421c8a594125a1d830b5a15d4262f5813ec",
+      "claimed": "ab71efab85a81441d5f99c64ce4ab421c8a594125a1d830b5a15d4262f5813ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs03-free-blastocyst\\index.html",
+      "bytes": 1407807,
+      "sha256": "f1fd568c9a2c04d3b25d099660d647e128e2260377b62bfd67145e4741a25f65",
+      "claimed": "f1fd568c9a2c04d3b25d099660d647e128e2260377b62bfd67145e4741a25f65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs03-free-blastocyst\\review-receipt.json",
+      "bytes": 3704,
+      "sha256": "d227100de3e848fcf1d6daf16c0b1a01a4d9610441bf1a7382a30b6e49d4de03",
+      "claimed": "d227100de3e848fcf1d6daf16c0b1a01a4d9610441bf1a7382a30b6e49d4de03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs03-free-blastocyst\\side-view-assumed.png",
+      "bytes": 340148,
+      "sha256": "87bec0455efa254987338ae048111857dccf6e7a0763af2546c3b2e429887df9",
+      "claimed": "87bec0455efa254987338ae048111857dccf6e7a0763af2546c3b2e429887df9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs03-free-blastocyst\\three-quarter-view-assumed.png",
+      "bytes": 313686,
+      "sha256": "b31cf5ce5cd8d6875345c2037c11f288653fcd8bfdf39300db41602d9d990a82",
+      "claimed": "b31cf5ce5cd8d6875345c2037c11f288653fcd8bfdf39300db41602d9d990a82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs04-attaching-blastocyst\\front-view-assumed.png",
+      "bytes": 321448,
+      "sha256": "4dfcd752253deee9c5f7cb2c83df7611a3c68137ad4371f9bb2be8c109ebe013",
+      "claimed": "4dfcd752253deee9c5f7cb2c83df7611a3c68137ad4371f9bb2be8c109ebe013"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs04-attaching-blastocyst\\index.html",
+      "bytes": 1294994,
+      "sha256": "c6b4d762c136a07a89ea450dae12e460bc83e775bbb5045d4da4c2d9d65f47c0",
+      "claimed": "c6b4d762c136a07a89ea450dae12e460bc83e775bbb5045d4da4c2d9d65f47c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs04-attaching-blastocyst\\review-receipt.json",
+      "bytes": 3628,
+      "sha256": "5498004e6ffd83e2905dadb57d1aff35ea397ef00643de5714918d1da741551d",
+      "claimed": "5498004e6ffd83e2905dadb57d1aff35ea397ef00643de5714918d1da741551d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs04-attaching-blastocyst\\side-view-assumed.png",
+      "bytes": 285433,
+      "sha256": "42260cdc2f318b0210f9cf17b8beb101dfd78f5cd6f134c3994edb76f809d3ad",
+      "claimed": "42260cdc2f318b0210f9cf17b8beb101dfd78f5cd6f134c3994edb76f809d3ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs04-attaching-blastocyst\\three-quarter-view-assumed.png",
+      "bytes": 347522,
+      "sha256": "e5f297a794ed41219101c8a9ed3dac9525ebcc2b5dd56a9d1dd3730bc1d25bbb",
+      "claimed": "e5f297a794ed41219101c8a9ed3dac9525ebcc2b5dd56a9d1dd3730bc1d25bbb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs05-bilaminar-disc\\front-view-assumed.png",
+      "bytes": 455346,
+      "sha256": "42c9d1cd9a49cc0e42018fdb81838c7d5bf8ffbeaf03eb8771ac828bea508c62",
+      "claimed": "42c9d1cd9a49cc0e42018fdb81838c7d5bf8ffbeaf03eb8771ac828bea508c62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs05-bilaminar-disc\\index.html",
+      "bytes": 1780973,
+      "sha256": "ee8dbc8edfb82abaaf0a152704945b07f310cf9f8773c0fcb63dcf7668bc666e",
+      "claimed": "ee8dbc8edfb82abaaf0a152704945b07f310cf9f8773c0fcb63dcf7668bc666e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs05-bilaminar-disc\\review-receipt.json",
+      "bytes": 3704,
+      "sha256": "e5d07af458de8feaa4f1c04a6b335a036be1bfd041186ad3bb3b705a96cb025e",
+      "claimed": "e5d07af458de8feaa4f1c04a6b335a036be1bfd041186ad3bb3b705a96cb025e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs05-bilaminar-disc\\side-view-assumed.png",
+      "bytes": 399331,
+      "sha256": "125f90c64790b79a0f67ea6ee4b678685b000a3e3f05a08459b8adf2446f5c6c",
+      "claimed": "125f90c64790b79a0f67ea6ee4b678685b000a3e3f05a08459b8adf2446f5c6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs05-bilaminar-disc\\three-quarter-view-assumed.png",
+      "bytes": 464168,
+      "sha256": "3abb73b281f0ba7698a6ee46bf4ea47423929600087a9b956e9d1130c6e032f6",
+      "claimed": "3abb73b281f0ba7698a6ee46bf4ea47423929600087a9b956e9d1130c6e032f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs06-chorionic-vesicle\\front-view-assumed.png",
+      "bytes": 418570,
+      "sha256": "285d3aa7881b0bfb90c792935bce0b24404e6449e9d3783d71d2924d2c2b6437",
+      "claimed": "285d3aa7881b0bfb90c792935bce0b24404e6449e9d3783d71d2924d2c2b6437"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs06-chorionic-vesicle\\index.html",
+      "bytes": 1788587,
+      "sha256": "9eb819200a9fb5c318cbe8a4f633d6178d04f973808f2eaf04b651b01721cfd9",
+      "claimed": "9eb819200a9fb5c318cbe8a4f633d6178d04f973808f2eaf04b651b01721cfd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs06-chorionic-vesicle\\review-receipt.json",
+      "bytes": 3705,
+      "sha256": "2ac8a79d30befbaeddbe8cdc302ae2ed83c83ed2332b6197fb821302b18f577c",
+      "claimed": "2ac8a79d30befbaeddbe8cdc302ae2ed83c83ed2332b6197fb821302b18f577c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs06-chorionic-vesicle\\side-view-assumed.png",
+      "bytes": 445344,
+      "sha256": "e8018761b79917d946dde606eaace41427de6d3d915c7fd23883872c1954e55b",
+      "claimed": "e8018761b79917d946dde606eaace41427de6d3d915c7fd23883872c1954e55b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\stage-preview\\cs06-chorionic-vesicle\\three-quarter-view-assumed.png",
+      "bytes": 460634,
+      "sha256": "a4cc802cd0104a6f76cb3624cf05fc2961352cb121cb4cdf65729ec83c7c30c4",
+      "claimed": "a4cc802cd0104a6f76cb3624cf05fc2961352cb121cb4cdf65729ec83c7c30c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\sections\\axial-chorionic-vesicle.json",
+      "bytes": 1209,
+      "sha256": "29524831ae352dca9cca6ec3e0be8d9daa2bebd9cb8f293325a3231ee2295c92",
+      "claimed": "29524831ae352dca9cca6ec3e0be8d9daa2bebd9cb8f293325a3231ee2295c92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\sections\\coronal-bilaminar-amniotic-yolk-amnion-oblique.json",
+      "bytes": 1204,
+      "sha256": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86",
+      "claimed": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\sections\\coronal-bilaminar-amniotic-yolk-yolk-oblique.json",
+      "bytes": 1207,
+      "sha256": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382",
+      "claimed": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "a6ff26b28898351ae6502a0ae160509382de9f3ec7cb047c0af7c45d956d0af1",
+      "claimed": "a6ff26b28898351ae6502a0ae160509382de9f3ec7cb047c0af7c45d956d0af1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\diagnostics\\coronal-bilaminar-amniotic-yolk.json",
+      "bytes": 1199,
+      "sha256": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45",
+      "claimed": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 382336,
+      "sha256": "3f9b3e081ccecab173d0cb9c56d2169af63fa57fcdec5b0198db30b0e5d28615",
+      "claimed": "3f9b3e081ccecab173d0cb9c56d2169af63fa57fcdec5b0198db30b0e5d28615"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\attachment-pole-and-blastocoel.png",
+      "bytes": 17629,
+      "sha256": "7a2fc54230073f270f53a60d9b7d90836a679912bade5e66205f375bee0bdf46",
+      "claimed": "7a2fc54230073f270f53a60d9b7d90836a679912bade5e66205f375bee0bdf46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5",
+      "claimed": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\bilaminar-amnion-primary-yolk.png",
+      "bytes": 25660,
+      "sha256": "58f1531b8b1fb43bf3a612abc784ded199bafaba07efdbde7bf60a0b82e3a516",
+      "claimed": "58f1531b8b1fb43bf3a612abc784ded199bafaba07efdbde7bf60a0b82e3a516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b",
+      "claimed": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\chorionic-cavity-and-stalk-relief.png",
+      "bytes": 27436,
+      "sha256": "e3d4f1ceabde999ef43b4e43ce3e30274bf94f35264a836f698d4b89f352259d",
+      "claimed": "e3d4f1ceabde999ef43b4e43ce3e30274bf94f35264a836f698d4b89f352259d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e",
+      "claimed": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\free-blastocyst-embryonic-pole.png",
+      "bytes": 15365,
+      "sha256": "d94efd84fc8a5ae35e74764f14b353bf687b19e207e9f4ed06389fa40b2b3f8c",
+      "claimed": "d94efd84fc8a5ae35e74764f14b353bf687b19e207e9f4ed06389fa40b2b3f8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01",
+      "claimed": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\dissection\\zygote-pronuclei.png",
+      "bytes": 12915,
+      "sha256": "4cd40a02b7f2e9e999af33e54c11ec97ae1de04eed52e323b5df0ff9aca633bf",
+      "claimed": "4cd40a02b7f2e9e999af33e54c11ec97ae1de04eed52e323b5df0ff9aca633bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0",
+      "claimed": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 82624,
+      "sha256": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57",
+      "claimed": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1",
+      "claimed": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709",
+      "claimed": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532",
+      "claimed": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09",
+      "claimed": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\stages-evidence\\cs02-separate-blastomeres.10d",
+      "bytes": 678848,
+      "sha256": "76d19079bba6990629ef63e4af76edfd74a0e7eb314415ea4e3d78639650226d",
+      "claimed": "76d19079bba6990629ef63e4af76edfd74a0e7eb314415ea4e3d78639650226d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa",
+      "claimed": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8",
+      "claimed": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73",
+      "claimed": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df",
+      "claimed": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d",
+      "claimed": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\blastocoel-cavity.10d",
+      "bytes": 290304,
+      "sha256": "58d69d353b468b9f3fc7b8a1381b4421fa1406b3ec90d08fa12e3e3e625ffb4c",
+      "claimed": "58d69d353b468b9f3fc7b8a1381b4421fa1406b3ec90d08fa12e3e3e625ffb4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\blastocoel-cavity.sdfb",
+      "bytes": 193600,
+      "sha256": "c61647bcde30da6b467f7f3f52763fc978fd6e947881a7babb1e35c64694f16e",
+      "claimed": "c61647bcde30da6b467f7f3f52763fc978fd6e947881a7babb1e35c64694f16e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\amniotic-cavity.10d",
+      "bytes": 440000,
+      "sha256": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9",
+      "claimed": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\amniotic-cavity.sdfb",
+      "bytes": 303040,
+      "sha256": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7",
+      "claimed": "c731dc4d3c64639524f12e65b5110a0a70bd575073e2d9fdb9b12e4fbec19dd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\primary-yolk-sac-cavity.10d",
+      "bytes": 343232,
+      "sha256": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29",
+      "claimed": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\primary-yolk-sac-cavity.sdfb",
+      "bytes": 206272,
+      "sha256": "e373241b898cff75b85d87beda0ab9d20f005a2fa0b7592eb93134c03a01613f",
+      "claimed": "e373241b898cff75b85d87beda0ab9d20f005a2fa0b7592eb93134c03a01613f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\chorionic-cavity.10d",
+      "bytes": 319680,
+      "sha256": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1",
+      "claimed": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\chorionic-cavity.sdfb",
+      "bytes": 202816,
+      "sha256": "06de1540d609164e8547e2e4967a3c6dc6993035d1a682daab9510c4bf7935b3",
+      "claimed": "06de1540d609164e8547e2e4967a3c6dc6993035d1a682daab9510c4bf7935b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\cs03-closed-wall-preview-evidence.json",
+      "bytes": 2414,
+      "sha256": "6825431524cd484e962590b2478c1d0068fc313d0b078fff0bfbacd5af496a2d",
+      "claimed": "6825431524cd484e962590b2478c1d0068fc313d0b078fff0bfbacd5af496a2d"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.hmc",
+      "bytes": 15175341,
+      "sha256": "c8fd947e96e08e37debaf6877033c5f57088471da0babc42b4e5bb0912055474"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\dissection-source\\source-leaf.hmc",
+      "bytes": 2864512,
+      "sha256": "4f03b7c8c9b10ed649a6fa2ddc37d65c5e37f75f9ce33c97111d2fa8da7082f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\source-leaf.hmc",
+      "bytes": 1696168,
+      "sha256": "db0e95eba0049a9ec0ba9fbd68e6b6046bf4f3a71819de3c44e14cf79e027806"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.hmc",
+      "bytes": 15175341,
+      "sha256": "c8fd947e96e08e37debaf6877033c5f57088471da0babc42b4e5bb0912055474"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\amniotic-cavity\\source-leaf.hmc",
+      "bytes": 1674747,
+      "sha256": "77cb3408bc7794a3b3136c8ca50487bd8b9e2f9df8efb7279ab2ae1094b1a061"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\blastocoel-cavity\\source-leaf.hmc",
+      "bytes": 579560,
+      "sha256": "5997b484f9cdb572b06281f872fec9823bb47251d5d4b93f33ae76d3b1027e26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\chorionic-cavity\\source-leaf.hmc",
+      "bytes": 669652,
+      "sha256": "69b864e9881c6373cd7d2408b20218634258fa4280d884828b204374ad9d152d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\primary-yolk-sac-cavity\\source-leaf.hmc",
+      "bytes": 718837,
+      "sha256": "7467d96c004385bb3b77619ebc0e5a2786b373790cb0d9a35a76d292a38c6310"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\source-leaf.hmc",
+      "bytes": 2237423,
+      "sha256": "96a322ca3ff7790b688348c3cf1edec5a9fd826111bd2fab51ff384683c8643b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\dissection\\source-leaf.hmc",
+      "bytes": 2909561,
+      "sha256": "6d372854cad42d09b3486f7989941df7af7941d2e000f47ede66018baa5df334"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\source-leaf.hmc",
+      "bytes": 1720747,
+      "sha256": "83806ea68b479e5a4e7905936c1b2b1f1311135f487e91ace2336ede46bf4df6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\native-field-0\\source-leaf.hmc",
+      "bytes": 600041,
+      "sha256": "ab760db5ae54e711c309e4ae8e76111b16ce016b51f775b38020a96d09eb6cba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-b\\dissection\\source-leaf.hmc",
+      "bytes": 2864512,
+      "sha256": "4f03b7c8c9b10ed649a6fa2ddc37d65c5e37f75f9ce33c97111d2fa8da7082f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-0\\source-leaf.hmc",
+      "bytes": 579560,
+      "sha256": "5997b484f9cdb572b06281f872fec9823bb47251d5d4b93f33ae76d3b1027e26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-1\\source-leaf.hmc",
+      "bytes": 1674747,
+      "sha256": "77cb3408bc7794a3b3136c8ca50487bd8b9e2f9df8efb7279ab2ae1094b1a061"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-2\\source-leaf.hmc",
+      "bytes": 718837,
+      "sha256": "7467d96c004385bb3b77619ebc0e5a2786b373790cb0d9a35a76d292a38c6310"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-3\\source-leaf.hmc",
+      "bytes": 669652,
+      "sha256": "69b864e9881c6373cd7d2408b20218634258fa4280d884828b204374ad9d152d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\source-leaf.hmc",
+      "bytes": 1696168,
+      "sha256": "db0e95eba0049a9ec0ba9fbd68e6b6046bf4f3a71819de3c44e14cf79e027806"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\amniotic-cavity.10d",
+      "bytes": 440000,
+      "sha256": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\blastocoel-cavity.10d",
+      "bytes": 275968,
+      "sha256": "cfb9c92fa59f22be84db345dd0dbddc8a4fd5e3d04cffc04570084ee7feb4858"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\chorionic-cavity.10d",
+      "bytes": 319680,
+      "sha256": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.10d",
+      "bytes": 444928,
+      "sha256": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\primary-yolk-sac-cavity.10d",
+      "bytes": 343232,
+      "sha256": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\amniotic-cavity.10d",
+      "bytes": 440000,
+      "sha256": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\blastocoel-cavity.10d",
+      "bytes": 275968,
+      "sha256": "cfb9c92fa59f22be84db345dd0dbddc8a4fd5e3d04cffc04570084ee7feb4858"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\chorionic-cavity.10d",
+      "bytes": 319680,
+      "sha256": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.10d",
+      "bytes": 444928,
+      "sha256": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\primary-yolk-sac-cavity.10d",
+      "bytes": 343232,
+      "sha256": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 350848,
+      "sha256": "7d73ade0f11c3fdf306450fc3dcc7aaf283aa6381c46914299fc7c5779e7292a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 335872,
+      "sha256": "3a04778fddd6551e7887009bf0755cdaff34fcae696542cb2b5bd6640cef174d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "8be4b61820327c2cc5e93e18d803a0b829e1d3bc2a5588e43a3eee581c1ed102"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\primary-yolk-sac-cavity\\export\\primary-yolk-sac-cavity.10d",
+      "bytes": 343232,
+      "sha256": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\chorionic-cavity\\export\\chorionic-cavity.10d",
+      "bytes": 319680,
+      "sha256": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\blastocoel-cavity\\export\\blastocoel-cavity.10d",
+      "bytes": 275968,
+      "sha256": "cfb9c92fa59f22be84db345dd0dbddc8a4fd5e3d04cffc04570084ee7feb4858"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\amniotic-cavity\\export\\amniotic-cavity.10d",
+      "bytes": 440000,
+      "sha256": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\amniotic-cavity\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.10d",
+      "bytes": 444928,
+      "sha256": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 335872,
+      "sha256": "3a04778fddd6551e7887009bf0755cdaff34fcae696542cb2b5bd6640cef174d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "8be4b61820327c2cc5e93e18d803a0b829e1d3bc2a5588e43a3eee581c1ed102"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\geometry-probe\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 350848,
+      "sha256": "7d73ade0f11c3fdf306450fc3dcc7aaf283aa6381c46914299fc7c5779e7292a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 335872,
+      "sha256": "3a04778fddd6551e7887009bf0755cdaff34fcae696542cb2b5bd6640cef174d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "8be4b61820327c2cc5e93e18d803a0b829e1d3bc2a5588e43a3eee581c1ed102"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\dissection-source\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 350848,
+      "sha256": "7d73ade0f11c3fdf306450fc3dcc7aaf283aa6381c46914299fc7c5779e7292a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\dissection-source\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\dissection-source\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\dissection-source\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\dissection-source\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 82624,
+      "sha256": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-d\\geometry-probe\\export\\stages-evidence\\cs02-separate-blastomeres.10d",
+      "bytes": 678848,
+      "sha256": "76d19079bba6990629ef63e4af76edfd74a0e7eb314415ea4e3d78639650226d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\native-field-0\\export\\blastocoel-cavity.10d",
+      "bytes": 290304,
+      "sha256": "58d69d353b468b9f3fc7b8a1381b4421fa1406b3ec90d08fa12e3e3e625ffb4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 335872,
+      "sha256": "3a04778fddd6551e7887009bf0755cdaff34fcae696542cb2b5bd6640cef174d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\geometry-probe\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\dissection\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 382336,
+      "sha256": "3f9b3e081ccecab173d0cb9c56d2169af63fa57fcdec5b0198db30b0e5d28615"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\dissection\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\dissection\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\dissection\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\dissection\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-b\\dissection\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 350848,
+      "sha256": "7d73ade0f11c3fdf306450fc3dcc7aaf283aa6381c46914299fc7c5779e7292a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-b\\dissection\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-b\\dissection\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-b\\dissection\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-b\\dissection\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-3\\export\\chorionic-cavity.10d",
+      "bytes": 319680,
+      "sha256": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-2\\export\\primary-yolk-sac-cavity.10d",
+      "bytes": 343232,
+      "sha256": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-1\\export\\amniotic-cavity.10d",
+      "bytes": 440000,
+      "sha256": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-1\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.10d",
+      "bytes": 444928,
+      "sha256": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-0\\export\\blastocoel-cavity.10d",
+      "bytes": 275968,
+      "sha256": "cfb9c92fa59f22be84db345dd0dbddc8a4fd5e3d04cffc04570084ee7feb4858"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 335872,
+      "sha256": "3a04778fddd6551e7887009bf0755cdaff34fcae696542cb2b5bd6640cef174d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "8be4b61820327c2cc5e93e18d803a0b829e1d3bc2a5588e43a3eee581c1ed102"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\probe-a\\geometry-probe\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\amniotic-cavity.10d",
+      "bytes": 440000,
+      "sha256": "ce85275d500f5d7490a0573ee7a79381e3e91173cb23d73ed9f4c6ca7a781be9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\blastocoel-cavity.10d",
+      "bytes": 290304,
+      "sha256": "58d69d353b468b9f3fc7b8a1381b4421fa1406b3ec90d08fa12e3e3e625ffb4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\chorionic-cavity.10d",
+      "bytes": 319680,
+      "sha256": "1602bfa8cda97b13e11afad3b7398bbe9e8949cc0e5d867aebd48c0537b224a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.10d",
+      "bytes": 444928,
+      "sha256": "f663e86af6e451ba6709bcd630f9647c26810f5ff4924f2d03643ee925c43643"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\primary-yolk-sac-cavity.10d",
+      "bytes": 343232,
+      "sha256": "cba1f391d63a4bf57f670c29776a5d2582ddd71e74897fe9f269607c95218e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\casts\\amnion.10d",
+      "bytes": 31744,
+      "sha256": "3cd0dec6505db2047086f029d94e3ab2afdc85c5aefddcac363abaa1fddb42aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\casts\\attach-lumen.10d",
+      "bytes": 33792,
+      "sha256": "3fcb2c79322e4496c975968370474f735f1344bfa2ed56bb24ae95f7125c63b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\casts\\chorion-lumen.10d",
+      "bytes": 49280,
+      "sha256": "54acb11bda631472dd5b9332f1b6bfd559f8fffe412ca807ab8521af0047ce73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\casts\\free-lumen.10d",
+      "bytes": 33792,
+      "sha256": "0898c676b817d431af6e45cddcc5aedc90b968d75b81ab11588fe4e5ee9173df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\casts\\yolk.10d",
+      "bytes": 40512,
+      "sha256": "5412013b1a0040e95d2b52db0d0256dcf90e43da2b582ff6e1686aa7fb969e9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\dissection\\attachment-pole-and-blastocoel.10d",
+      "bytes": 382336,
+      "sha256": "3f9b3e081ccecab173d0cb9c56d2169af63fa57fcdec5b0198db30b0e5d28615"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\dissection\\bilaminar-amnion-primary-yolk.10d",
+      "bytes": 614656,
+      "sha256": "436f56a277eb58e9939e309a9e16f6c58c05154474383711a55d5ec55977e1b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\dissection\\chorionic-cavity-and-stalk-relief.10d",
+      "bytes": 558656,
+      "sha256": "94aaef06b1e897346be3962a4b366ba2acaa80122cac1591e9b417fab22ac25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\dissection\\free-blastocyst-embryonic-pole.10d",
+      "bytes": 330112,
+      "sha256": "46a1761a21337ebd47e162710dd34909e3961cb4c7673b0358cf7b53c3d5a82e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\dissection\\zygote-pronuclei.10d",
+      "bytes": 216768,
+      "sha256": "49119adfe922b430f6bc44bf05ed5ea63bfeaa911d50cf056bfba24dc3be3f01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\stages\\cs01-zygote.10d",
+      "bytes": 50432,
+      "sha256": "da1a2e40dca4bbb9361058d7764174fb6be75ff253b2e4523bec4eb2d43329d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\stages\\cs02-compact-morula.10d",
+      "bytes": 82624,
+      "sha256": "098293b4c5b7f2ea8690cbd3b9ea20daac6c2b3d87ca3c1868f5232e32a24b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\stages\\cs03-free-blastocyst.10d",
+      "bytes": 81344,
+      "sha256": "2735059000284972dc8a8fad7f86cad46f920f6ac3d7167ac5e837702cf2c6d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\stages\\cs04-attaching-blastocyst.10d",
+      "bytes": 95616,
+      "sha256": "94d83e9b6a704d370214c29b3d4766c8f122af9caea07233db9afcf0ad9a3709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\stages\\cs05-bilaminar-disc.10d",
+      "bytes": 135936,
+      "sha256": "8e4476386cf2d328675b57760f6830ba5d6e8f89b902368deb37a6e6a524b532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\stages\\cs06-chorionic-vesicle.10d",
+      "bytes": 115840,
+      "sha256": "973c0fcb1c5a08c0add0aaf6511e26d499bc8ff55c79d00d3e843bac0bf04f09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\stages-evidence\\cs02-separate-blastomeres.10d",
+      "bytes": 678848,
+      "sha256": "76d19079bba6990629ef63e4af76edfd74a0e7eb314415ea4e3d78639650226d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\element.q42",
+      "bytes": 11899,
+      "sha256": "c85a651652ec83ff965f89f2df3e468a09072f96a44fa32e632d7c15f021795a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.q42",
+      "bytes": 11899,
+      "sha256": "4297683a602a453b9fbc545da13314e8b3d307930bd629160343f228b9ecd352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 11899,
+      "sha256": "c85a651652ec83ff965f89f2df3e468a09072f96a44fa32e632d7c15f021795a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\semantics\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.q42",
+      "bytes": 11899,
+      "sha256": "4297683a602a453b9fbc545da13314e8b3d307930bd629160343f228b9ecd352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\semantics\\element.q42",
+      "bytes": 11899,
+      "sha256": "c85a651652ec83ff965f89f2df3e468a09072f96a44fa32e632d7c15f021795a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\semantics\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.q42",
+      "bytes": 11899,
+      "sha256": "4297683a602a453b9fbc545da13314e8b3d307930bd629160343f228b9ecd352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 12294,
+      "sha256": "db00e40a31ece869717f9a0759d64483640d2c86f64b9783fcea5746aa3aa45f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\semantics\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.q42",
+      "bytes": 12294,
+      "sha256": "54d5094f628e7811c464af60c040d474d7787767f582c7457bda535c000706fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 12294,
+      "sha256": "db00e40a31ece869717f9a0759d64483640d2c86f64b9783fcea5746aa3aa45f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\export\\semantics\\human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06.q42",
+      "bytes": 12294,
+      "sha256": "54d5094f628e7811c464af60c040d474d7787767f582c7457bda535c000706fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "36f75b3ca37dd0ba376c9766cbf9dd18e866d984b24fd22f0a7ae9bb02c0ddb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\blastocoel-cavity\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "36f75b3ca37dd0ba376c9766cbf9dd18e866d984b24fd22f0a7ae9bb02c0ddb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "36f75b3ca37dd0ba376c9766cbf9dd18e866d984b24fd22f0a7ae9bb02c0ddb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-c\\native-field-0\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "a6ff26b28898351ae6502a0ae160509382de9f3ec7cb047c0af7c45d956d0af1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-0\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "36f75b3ca37dd0ba376c9766cbf9dd18e866d984b24fd22f0a7ae9bb02c0ddb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\sections\\midsagittal-blastocyst-implantation.json",
+      "bytes": 1210,
+      "sha256": "a6ff26b28898351ae6502a0ae160509382de9f3ec7cb047c0af7c45d956d0af1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\diagnostics\\coronal-bilaminar-amniotic-yolk.json",
+      "bytes": 1199,
+      "sha256": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\sections\\coronal-bilaminar-amniotic-yolk-amnion-oblique.json",
+      "bytes": 1204,
+      "sha256": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\strict\\export\\sections\\coronal-bilaminar-amniotic-yolk-yolk-oblique.json",
+      "bytes": 1207,
+      "sha256": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\primary-yolk-sac-cavity\\export\\sections\\coronal-bilaminar-amniotic-yolk-yolk-oblique.json",
+      "bytes": 1207,
+      "sha256": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\amniotic-cavity\\export\\diagnostics\\coronal-bilaminar-amniotic-yolk.json",
+      "bytes": 1199,
+      "sha256": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\section-sources\\amniotic-cavity\\export\\sections\\coronal-bilaminar-amniotic-yolk-amnion-oblique.json",
+      "bytes": 1204,
+      "sha256": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\diagnostics\\coronal-bilaminar-amniotic-yolk.json",
+      "bytes": 1199,
+      "sha256": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\sections\\coronal-bilaminar-amniotic-yolk-amnion-oblique.json",
+      "bytes": 1204,
+      "sha256": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\retained-provisional-separation\\canonical\\export\\sections\\coronal-bilaminar-amniotic-yolk-yolk-oblique.json",
+      "bytes": 1207,
+      "sha256": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-2\\export\\sections\\coronal-bilaminar-amniotic-yolk-yolk-oblique.json",
+      "bytes": 1207,
+      "sha256": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-1\\export\\diagnostics\\coronal-bilaminar-amniotic-yolk.json",
+      "bytes": 1199,
+      "sha256": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\proof-a\\native-field-1\\export\\sections\\coronal-bilaminar-amniotic-yolk-amnion-oblique.json",
+      "bytes": 1204,
+      "sha256": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\diagnostics\\coronal-bilaminar-amniotic-yolk.json",
+      "bytes": 1199,
+      "sha256": "460659be29ea5bebefb4ad60dc8e408db0055204c314b67c7eede90b41571b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\sections\\coronal-bilaminar-amniotic-yolk-amnion-oblique.json",
+      "bytes": 1204,
+      "sha256": "0706a01440b5da9f601854407952ba1a092ec3fe48674458a82cfb1ed8b64c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2\\canonical\\strict\\export\\sections\\coronal-bilaminar-amniotic-yolk-yolk-oblique.json",
+      "bytes": 1207,
+      "sha256": "2595506173c6bdba235bcdf392e60f780cddd25db106a6e38857dff99321a382"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

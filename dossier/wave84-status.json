@@ -1,0 +1,9 @@
+{
+  "job": "EMBRYO-01-06",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:embryo:human-cleavage-morula-blastocyst-and-bilaminar-implantation-disc-cs01-to-cs06:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Discrete early developmental teaching stages illustrate cleavage, morula, blastocyst and implantation with a bilaminar disc.",
+  "openScope": "Embryo-specific longitudinal validation and terminology applicability remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave66\\embryo-cs01-cs06-r2"
+}
